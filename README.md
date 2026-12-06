@@ -1,7 +1,7 @@
  <!-- ================= HEADER ================= -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving%26color=0:0F172A,50:312E81,100:7C3AED%26height=220%26section=header%26text=MAHEK%2520PIRJADE%26fontSize=42%26fontColor=FFFFFF" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:7C3AED&height=220&section=header&text=MAHEK%20PIRJADE&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Aspiring%20Software%20Engineer%20%7C%20Java%20%26%20Full%20Stack%20Developer&descAlignY=60&descSize=16" width="100%" />
 </p>
 
 <p align="center">
@@ -49,30 +49,6 @@
 
 ---
 
-<h2 align="center">🚀 FEATURED PROJECT</h2>
-
-<table align="center">
-<tr>
-<td width="100%">
-
-<h3 align="center">🤖 LogicLens AI</h3>
-
-<p align="center">
-  <b>AI-Powered Smart Code Mentor</b>
-</p>
-
-<p align="center">
-  LogicLens AI is a smart code assistance platform that helps developers understand, debug and improve their code through AI-powered suggestions.
-</p>
-
-**✦ Key Features**
-
-- 💡 Code explanation and understanding
-- 🐞 Bug detection and identification
-- ⚡ Code optimization suggestions
-- 🧪 Test case generation
-- 🔐 User authentication
-- 📚 Code review history
 
 **✦ Tech Stack**
 
