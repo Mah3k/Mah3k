@@ -1,7 +1,11 @@
- <!-- ================= HEADER ================= -->
+<!-- ================= HEADER ================= -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:7C3AED&height=220&section=header&text=MAHEK%20PIRJADE&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Aspiring%20Software%20Engineer%20%7C%20Java%20%26%20Full%20Stack%20Developer&descAlignY=60&descSize=16" width="100%" />
+  <img
+    src="https://capsule-render.vercel.app/api?type=wave&color=0F172A&height=220&section=header&text=MAHEK%20PIRJADE&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Aspiring%20Software%20Engineer%20%7C%20Java%20%26%20Full%20Stack%20Developer&descAlignY=60&descSize=16"
+    width="100%"
+    alt="Mahek Pirjade - Aspiring Software Engineer"
+  />
 </p>
 
 <p align="center">
